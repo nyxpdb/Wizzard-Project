@@ -1,0 +1,85 @@
+/* =================================================================== */
+/* ARQUIVO: common.css                                                 */
+/* DESCRIÇÃO: Estilos globais compartilhados por TODAS as páginas.   */
+/* =================================================================== */
+
+/* --- 1. CONFIGURAÇÕES GLOBAIS, TEMAS E VARIÁVEIS --- */
+:root {
+    /* Tema Escuro (Padrão) */
+    --bg-color: #1a222a;
+    --surface-color: rgba(39, 52, 62, 0.7);
+    --primary-text-color: #f0f4f8;
+    --secondary-text-color: #a0b4c3;
+    --accent-color: #c4d8e5;
+    --accent-color-text: #1a222a;
+    --border-color: rgba(255, 255, 255, 0.1);
+    --shadow-color: rgba(0, 0, 0, 0.2);
+    --hover-bg-color: rgba(255, 255, 255, 0.05);
+    --status-active-bg: rgba(40, 167, 69, 0.2);
+    --status-active-text: #58dd7a;
+    --status-expired-bg: rgba(220, 53, 69, 0.2);
+    --status-expired-text: #ff8e9b;
+    --status-pending-bg: rgba(255, 193, 7, 0.2);
+    --status-pending-text: #ffde8a;
+}
+
+body.light-theme {
+    /* Tema Claro */
+    --bg-color: #f0f4f8;
+    --surface-color: rgba(255, 255, 255, 0.7);
+    --primary-text-color: #2c3e50;
+    --secondary-text-color: #5d6d7e;
+    --accent-color: #3498db;
+    --accent-color-text: #ffffff;
+    --border-color: rgba(0, 0, 0, 0.1);
+    --shadow-color: rgba(0, 0, 0, 0.1);
+    --hover-bg-color: rgba(0, 0, 0, 0.03);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Inter', sans-serif; background-color: var(--bg-color); color: var(--primary-text-color); min-height: 100vh; overflow-x: hidden; transition: background-color 0.3s ease; }
+
+/* --- 2. FUNDO AURORA --- */
+@keyframes aurora-animation { 0% { transform: translate(-50%, -50%) rotate(0deg); } 50% { transform: translate(-50%, -50%) rotate(180deg); } 100% { transform: translate(-50%, -50%) rotate(360deg); } }
+.aurora-background { position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: -1; overflow: hidden; }
+.aurora-shape { position: absolute; border-radius: 50%; filter: blur(100px); opacity: 0.4; }
+.shape1 { width: 400px; height: 400px; background-color: #3a7bd5; top: 20%; left: 30%; animation: aurora-animation 20s infinite linear; }
+.shape2 { width: 300px; height: 300px; background-color: #3aebd5; top: 60%; left: 70%; animation: aurora-animation 25s infinite linear reverse; }
+.shape3 { width: 350px; height: 350px; background-color: #9d3ad5; top: 50%; left: 10%; animation: aurora-animation 30s infinite linear; }
+
+
+/* --- 3. LAYOUT BASE DO DASHBOARD (SHELL) --- */
+.dashboard-layout { display: grid; grid-template-columns: 260px 1fr; height: 100vh; }
+.sidebar { background: var(--surface-color); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border-right: 1px solid var(--border-color); display: flex; flex-direction: column; padding: 20px; }
+.sidebar-header, .nav-link, .user-profile { transition: color 0.3s, background-color 0.3s; }
+.sidebar-header { display: flex; align-items: center; gap: 15px; padding: 10px; margin-bottom: 30px; }
+.sidebar-header .logo { width: 40px; height: 50px; background-color: #fff; clip-path: polygon(50% 0%, 100% 35%, 100% 100%, 0 100%, 0 35%); flex-shrink: 0; }
+.sidebar-header h2 { font-size: 22px; color: var(--primary-text-color); }
+.sidebar-nav { flex-grow: 1; }
+.nav-link { display: flex; align-items: center; gap: 15px; padding: 15px; margin-bottom: 8px; border-radius: 8px; text-decoration: none; color: var(--secondary-text-color); font-weight: 500; }
+.nav-link svg { width: 24px; height: 24px; }
+.nav-link:hover { background: var(--hover-bg-color); color: var(--primary-text-color); }
+.nav-link.active { background: var(--accent-color); color: var(--accent-color-text); }
+.sidebar-footer { margin-top: auto; }
+.main-content-wrapper { display: flex; flex-direction: column; overflow-y: auto; }
+.main-header { display: flex; justify-content: space-between; align-items: center; padding: 20px 30px; background: var(--surface-color); backdrop-filter: blur(20px); border-bottom: 1px solid var(--border-color); position: sticky; top: 0; z-index: 10; }
+.content-area { padding: 40px; }
+.page-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 30px; }
+.page-header h1 { font-size: 32px; font-weight: 700; }
+
+/* --- 4. COMPONENTES COMUNS --- */
+.cta-button { background: var(--accent-color); color: var(--accent-color-text); border: none; border-radius: 8px; padding: 12px 20px; font-weight: 700; cursor: pointer; transition: transform 0.2s, box-shadow 0.2s; }
+.cta-button:hover { transform: translateY(-2px); box-shadow: 0 4px 15px rgba(0,0,0,0.2); }
+.cta-button.secondary { background: var(--surface-color); color: var(--primary-text-color); border: 1px solid var(--border-color); }
+.theme-switcher { display: flex; align-items: center; }
+.theme-toggle-checkbox { display: none; }
+.theme-toggle-label { cursor: pointer; width: 50px; height: 26px; background: var(--bg-color); border: 1px solid var(--border-color); border-radius: 50px; position: relative; transition: background-color 0.3s; }
+.theme-toggle-label::after { content: ''; position: absolute; top: 2px; left: 2px; width: 20px; height: 20px; border-radius: 50%; background: var(--secondary-text-color); transition: transform 0.3s; }
+.theme-toggle-checkbox:checked + .theme-toggle-label { background: var(--accent-color); }
+.theme-toggle-checkbox:checked + .theme-toggle-label::after { transform: translateX(24px); background: #fff; }
+
+/* --- 5. RESPONSIVIDADE BASE --- */
+@media (max-width: 1024px) {
+    .dashboard-layout { grid-template-columns: 1fr; }
+    .sidebar { display: none; /* Em um app real, seria um menu hambúrguer */ }
+}

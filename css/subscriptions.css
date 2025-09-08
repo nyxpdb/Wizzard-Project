@@ -1,0 +1,37 @@
+/* =================================================================== */
+/* ARQUIVO: subscriptions.css                                          */
+/* DESCRIÇÃO: Estilos exclusivos para a página de ASSINATURAS.         */
+/* =================================================================== */
+
+.subscriptions-page .page-header { text-align: center; max-width: 600px; margin: 0 auto 30px auto; }
+.subscriptions-page .subtitle { font-size: 18px; color: var(--secondary-text-color); margin-top: 10px; }
+
+.pricing-toggle { display: flex; justify-content: center; align-items: center; gap: 15px; margin-bottom: 40px; font-weight: 500; color: var(--secondary-text-color); }
+.discount-badge { background-color: var(--status-active-bg); color: var(--status-active-text); padding: 4px 8px; border-radius: 50px; font-size: 12px; margin-left: 5px; }
+
+.pricing-plans { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; align-items: center; margin-bottom: 60px; }
+.plan-card { background: var(--surface-color); border: 1px solid var(--border-color); border-radius: 16px; padding: 30px; text-align: center; transition: transform 0.3s, box-shadow 0.3s; position: relative; }
+.plan-card.recommended { transform: scale(1.05); border: 2px solid var(--accent-color); box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
+.recommended-badge { position: absolute; top: -15px; left: 50%; transform: translateX(-50%); background: var(--accent-color); color: var(--accent-color-text); padding: 6px 15px; border-radius: 50px; font-size: 12px; font-weight: 700; }
+.plan-name { font-size: 22px; font-weight: 700; color: var(--primary-text-color); margin-bottom: 10px; }
+.plan-description { font-size: 14px; color: var(--secondary-text-color); min-height: 60px; }
+.price { margin: 25px 0; display: flex; justify-content: center; align-items: baseline; color: var(--primary-text-color); }
+.price-currency { font-size: 24px; font-weight: 500; margin-right: 5px; }
+.price-value { font-size: 52px; font-weight: 700; }
+.price-period { font-size: 16px; color: var(--secondary-text-color); margin-left: 5px; }
+.price.custom { font-size: 24px; font-weight: 700; min-height: 78px; display: flex; align-items: center; }
+.plan-card .cta-button { width: 100%; margin: 15px 0; }
+.features-list { list-style: none; padding: 0; margin-top: 25px; text-align: left; }
+.features-list li { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; color: var(--secondary-text-color); font-size: 15px; }
+.features-list svg { width: 20px; height: 20px; color: var(--status-active-text); flex-shrink: 0; }
+.features-list li.dimmed { opacity: 0.5; }
+.features-list li.dimmed svg { color: var(--secondary-text-color); }
+
+.faq-container { max-width: 700px; margin: 0 auto; }
+.faq-container h2 { text-align: center; margin-bottom: 30px; }
+.faq-item { background: var(--surface-color); border: 1px solid var(--border-color); border-radius: 12px; margin-bottom: 10px; overflow: hidden; }
+.faq-item summary { display: flex; justify-content: space-between; align-items: center; padding: 20px; cursor: pointer; font-weight: 500; font-size: 16px; color: var(--primary-text-color); }
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item p { padding: 0 20px 20px 20px; color: var(--secondary-text-color); line-height: 1.6; }
+.faq-arrow { width: 20px; height: 20px; transition: transform 0.3s ease; }
+details[open] .faq-arrow { transform: rotate(180deg); }

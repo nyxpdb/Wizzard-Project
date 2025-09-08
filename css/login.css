@@ -1,0 +1,29 @@
+/* =================================================================== */
+/* ARQUIVO: login.css                                                  */
+/* DESCRIÇÃO: Estilos exclusivos para a página de LOGIN.               */
+/* =================================================================== */
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.top-nav {
+    display: flex; justify-content: space-between; align-items: center;
+    width: 100%; max-width: 1200px; padding: 30px 40px;
+    position: absolute; top: 0; left: 50%; transform: translateX(-50%); z-index: 10;
+}
+.top-nav a { color: var(--secondary-text-color); text-decoration: none; font-size: 14px; font-weight: 500; transition: color 0.3s ease; }
+.top-nav a:hover { color: var(--primary-text-color); }
+.signup-nav { display: flex; align-items: center; gap: 20px; color: var(--secondary-text-color); }
+.signup-link { border: 1px solid var(--secondary-text-color); padding: 8px 20px; border-radius: 50px; transition: all 0.3s ease; }
+.signup-link:hover { background-color: var(--accent-color); border-color: var(--accent-color); color: var(--accent-color-text); transform: scale(1.05); }
+
+.form-card {
+    width: 100%; max-width: 400px; padding: 40px; text-align: center;
+    background: var(--surface-color); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+    border: 1px solid var(--border-color); border-radius: 20px; box-shadow: 0 8px 32px 0 var(--shadow-color);
+    z-index: 5;
+}
+/* ... Adicione aqui outros estilos específicos do form de login se necessário ... */

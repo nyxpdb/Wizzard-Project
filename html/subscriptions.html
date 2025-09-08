@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assinaturas - Painel</title>
+    
+    <!-- CORREÇÃO: Adicionado o link para o CSS comum PRIMEIRO -->
+    <link rel="stylesheet" href="../css/common.css"> 
+    
+    <!-- DEPOIS, o link para o CSS específico da página -->
+    <link rel="stylesheet" href="../css/subscriptions.css"> 
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="aurora-background">
+        <div class="aurora-shape shape1"></div>
+        <div class="aurora-shape shape2"></div>
+        <div class="aurora-shape shape3"></div>
+    </div>
+
+    <div class="dashboard-layout">
+        <aside class="sidebar">
+            <!-- NOTA: Cole aqui o conteúdo completo do <aside> do seu dashboard.html -->
+             <div class="sidebar-header"><div class="logo"></div><h2>Painel</h2></div>
+            <nav class="sidebar-nav">
+                <a href="dashboard.html" class="nav-link" data-page="overview"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M10.5 4.5a3 3 0 00-3 3v.036c-1.032.22-1.934.734-2.585 1.487A5.25 5.25 0 004.5 12.75v3.1B2.625 15.85 2 15.44 2 15s0-.44.625-.85V12.75a5.25 5.25 0 00.415-2.227c.651-.753-1.553-1.266-2.585-1.487V7.5a3 3 0 003-3h3a3 3 0 003 3v.036c1.032.22 1.934.734 2.585 1.487A5.25 5.25 0 0019.5 12.75v3.1c.625.41 1.25.81 1.25.81s-.625.44-1.25.85V12.75a5.25 5.25 0 00-.415-2.227c-.651-.753-1.553-1.266-2.585-1.487V7.5a3 3 0 00-3-3h-3zM3.75 17.25a3.75 3.75 0 007.5 0h1.5a3.75 3.75 0 007.5 0H22.5V18s-1.03.22-2.06.392a2.25 2.25 0 01-2.375-1.944 3.75 3.75 0 00-7.13 0 2.25 2.25 0 01-2.375 1.944C7.53 18.22 6.5 18 6.5 18v-.75H3.75z"/></svg><span>Visão Geral</span></a>
+                <a href="subscriptions.html" class="nav-link active" data-page="subscriptions"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M2.25 8.25h19.5a.75.75 0 01.75.75v10.5a.75.75 0 01-.75.75H2.25a.75.75 0 01-.75-.75V9a.75.75 0 01.75-.75zM1.5 9V7.5A2.25 2.25 0 013.75 5.25h16.5A2.25 2.25 0 0122.5 7.5V9a.75.75 0 01-.75.75H2.25A.75.75 0 011.5 9zM15 15.75a.75.75 0 01.75-.75h4.5a.75.75 0 010 1.5h-4.5a.75.75 0 01-.75-.75z"/></svg><span>Assinaturas</span></a>
+                <!-- ... outros links ... -->
+            </nav>
+            <div class="sidebar-footer"><a href="login.html" class="nav-link"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" d="M12 2.25c-5.385 0-9.75 4.365-9.75 9.75s4.365 9.75 9.75 9.75 9.75-4.365 9.75-9.75S17.385 2.25 12 2.25zm-4.28 9.22a.75.75 0 000 1.06l3 3a.75.75 0 101.06-1.06l-1.72-1.72h5.69a.75.75 0 000-1.5h-5.69l1.72-1.72a.75.75 0 00-1.06-1.06l-3 3z" clip-rule="evenodd"/></svg><span>Sair</span></a></div>
+        </aside>
+
+        <div class="main-content-wrapper">
+             <header class="main-header">
+                <!-- NOTA: Cole aqui o conteúdo completo do <header> do seu dashboard.html -->
+                 <div class="search-bar">
+                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" d="M10.5 3.75a6.75 6.75 0 100 13.5 6.75 6.75 0 000-13.5zM2.25 10.5a8.25 8.25 0 1114.59 5.28l4.69 4.69a.75.75 0 11-1.06 1.06l-4.69-4.69A8.25 8.25 0 012.25 10.5z" clip-rule="evenodd"/></svg>
+                    <input type="search" placeholder="Procurar usuários, logs...">
+                </div>
+                <div class="header-actions">
+                    <div class="theme-switcher">
+                        <input type="checkbox" id="theme-toggle" class="theme-toggle-checkbox">
+                        <label for="theme-toggle" class="theme-toggle-label"></label>
+                    </div>
+                    <div class="user-profile">
+                        <img src="https://i.pravatar.cc/40?img=1" alt="Avatar do usuário">
+                        <span>Admin User</span>
+                    </div>
+                </div>
+             </header>
+
+            <main class="content-area subscriptions-page">
+                <div class="page-header">
+                    <h1>Escolha o Plano Perfeito para Você</h1>
+                    <p class="subtitle">Comece gratuitamente e evolua conforme sua necessidade. Cancele quando quiser.</p>
+                </div>
+
+                <div class="pricing-toggle">
+                    <span>Mensal</span>
+                    <label class="theme-switcher">
+                        <input type="checkbox" id="billing-toggle" class="theme-toggle-checkbox">
+                        <label for="billing-toggle" class="theme-toggle-label"></label>
+                    </label>
+                    <span>Anual <span class="discount-badge">Economize 20%</span></span>
+                </div>
+
+                <section class="pricing-plans">
+                    <!-- Cards de planos aqui... -->
+                     <div class="plan-card">
+                        <h2 class="plan-name">Básico</h2>
+                        <p class="plan-description">Para indivíduos e pequenos projetos que estão começando.</p>
+                        <div class="price">
+                            <span class="price-currency">R$</span>
+                            <span class="price-value" data-monthly="29" data-annually="23">29</span>
+                            <span class="price-period">/mês</span>
+                        </div>
+                        <button class="cta-button secondary">Começar Agora</button>
+                        <ul class="features-list">
+                            <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.052-.143z" clip-rule="evenodd" /></svg>10 Webhooks Ativos</li>
+                            <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.052-.143z" clip-rule="evenodd" /></svg>500 Usuários Gerenciados</li>
+                            <li class="dimmed"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path d="M6.28 5.22a.75.75 0 00-1.06 1.06L8.94 10l-3.72 3.72a.75.75 0 101.06 1.06L10 11.06l3.72 3.72a.75.75 0 101.06-1.06L11.06 10l3.72-3.72a.75.75 0 00-1.06-1.06L10 8.94 6.28 5.22z" /></svg>Logs avançados</li>
+                        </ul>
+                    </div>
+                    <div class="plan-card recommended">
+                        <div class="recommended-badge">Mais Popular</div>
+                        <h2 class="plan-name">Pro</h2>
+                        <p class="plan-description">Para times e empresas em crescimento que precisam de mais poder.</p>
+                        <div class="price">
+                            <span class="price-currency">R$</span>
+                            <span class="price-value" data-monthly="79" data-annually="63">79</span>
+                            <span class="price-period">/mês</span>
+                        </div>
+                        <button class="cta-button">Escolher Plano Pro</button>
+                        <ul class="features-list">
+                           <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.052-.143z" clip-rule="evenodd" /></svg>50 Webhooks Ativos</li>
+                            <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.052-.143z" clip-rule="evenodd" /></svg>5.000 Usuários Gerenciados</li>
+                            <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.052-.143z" clip-rule="evenodd" /></svg>Logs avançados</li>
+                        </ul>
+                    </div>
+                     <div class="plan-card">
+                        <h2 class="plan-name">Empresa</h2>
+                        <p class="plan-description">Soluções dedicadas para grandes corporações e alta demanda.</p>
+                        <div class="price custom">
+                            <span>Personalizado</span>
+                        </div>
+                        <button class="cta-button secondary">Entre em Contato</button>
+                        <ul class="features-list">
+                            <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.052-.143z" clip-rule="evenodd" /></svg>Webhooks Ilimitados</li>
+                            <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.052-.143z" clip-rule="evenodd" /></svg>Usuários Ilimitados</li>
+                            <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.052-.143z" clip-rule="evenodd" /></svg>Suporte Dedicado 24/7</li>
+                        </ul>
+                    </div>
+                </section>
+                
+                <section class="faq-container">
+                    <!-- FAQ aqui... -->
+                     <h2>Perguntas Frequentes</h2>
+                    <div class="faq-item">
+                        <details>
+                            <summary>
+                                <span>Posso cancelar minha assinatura a qualquer momento?</span>
+                                <svg class="faq-arrow" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.22 8.22a.75.75 0 011.06 0L10 11.94l3.72-3.72a.75.75 0 111.06 1.06l-4.25 4.25a.75.75 0 01-1.06 0L5.22 9.28a.75.75 0 010-1.06z" clip-rule="evenodd" /></svg>
+                            </summary>
+                            <p>Sim! Você pode cancelar sua assinatura a qualquer momento através do seu painel de controle. Não há taxas de cancelamento e você continuará com acesso aos recursos do seu plano até o final do período de faturamento.</p>
+                        </details>
+                    </div>
+                     <div class="faq-item">
+                        <details>
+                            <summary>
+                                <span>O que acontece se eu exceder o limite do meu plano?</span>
+                                <svg class="faq-arrow" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.22 8.22a.75.75 0 011.06 0L10 11.94l3.72-3.72a.75.75 0 111.06 1.06l-4.25 4.25a.75.75 0 01-1.06 0L5.22 9.28a.75.75 0 010-1.06z" clip-rule="evenodd" /></svg>
+                            </summary>
+                            <p>Nós o notificaremos por e-mail quando você se aproximar do seu limite. Caso o limite seja excedido, você terá a opção de fazer o upgrade para o próximo plano ou adquirir pacotes de uso adicionais.</p>
+                        </details>
+                    </div>
+                </section>
+            </main>
+        </div>
+    </div>
+    
+    <script src="subscriptions.script.js"></script>
+</body>
+</html>
